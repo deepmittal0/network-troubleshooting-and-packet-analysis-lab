@@ -1,5 +1,7 @@
 # Network Troubleshooting and Packet Analysis Lab
 
+![Where did the packets go? Compare sent and received packet counts to calculate loss on each path. path: Remote   ·   loss pct: 15.0](assets/project-illustration.jpg)
+
 **Portfolio project #34**  
 **Target roles:** Cloud & Technical Support  
 **Suggested stack:** Networking, Wireshark
