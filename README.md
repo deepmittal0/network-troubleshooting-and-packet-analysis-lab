@@ -1,13 +1,19 @@
-# Network Troubleshooting and Packet Analysis Lab
+# Network Troubleshooting — Packet Loss Analysis
 
-![Where did the packets go? Compare sent and received packet counts to calculate loss on each path. path: Remote   ·   loss pct: 15.0](assets/project-illustration.jpg)
+![Project illustration](assets/project-illustration.jpg)
 
-**Portfolio project #34**  
-**Target roles:** Cloud & Technical Support  
-**Suggested stack:** Networking, Wireshark
+## Problem and solution
+Computes packet-loss rates from authorized synthetic sent/received counts.
 
-## Status
-Starter scaffold. Define requirements, implement the core workflow, add tests, document setup and limitations, and include only results you have actually measured.
+## Quick start
+Python 3.11+; standard library only.
 
-## Data and security
-Use synthetic or authorized data only. Keep API keys in environment variables and do not commit credentials or personal/confidential data.
+```bash
+python packet_metrics.py 100 85
+python -m unittest discover -s tests
+```
+
+## Limitations
+Does not parse PCAP files or capture live network traffic; retransmission and DNS analysis remain future work.
+
+All bundled examples are synthetic.
